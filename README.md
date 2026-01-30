@@ -46,5 +46,9 @@
     <li><strong>JavaScript</strong> – Logic and interactivity</li>
   </ul>
 
+  <p align="center">
+  <img src="calculator.png" width="400">
+  </p>
+
 </body>
 </html>
